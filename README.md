@@ -1,6 +1,6 @@
 # GitHub Widget Desktop
 
-![GitHub Desktop Widget · Project House](assets/project-house-hero.svg)
+![GitHub Desktop Widget · Project House](assets/project-house-creative-hero.webp)
 
 
 A lightweight GitHub dashboard widget for Windows — always accessible on your desktop, hides to the system tray when minimized or closed.
