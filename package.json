@@ -20,7 +20,7 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "electron": "^42.4.1",
+    "electron": "^45.8.2",
     "electron-builder": "^26.15.3"
   },
   "build": {
